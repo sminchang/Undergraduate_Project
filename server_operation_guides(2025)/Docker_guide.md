@@ -3,7 +3,7 @@
 ## Docker 설치
 ```bash
 sudo apt update
-sudo apt install -y docker.io
+sudo apt install -y docker.io docker-compose-v2
 sudo apt install docker-compose
 
 sudo systemctl enable docker                   #재부팅 시 도커 자동 실행 설정                  
