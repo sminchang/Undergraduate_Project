@@ -25,23 +25,17 @@ sudo ./svc.sh start
 > GitHub 레포 → Settings → Secrets and variables → Actions → Variables
 
 ```text
-DEPLOY_DIR = /home/<user-name>/<repo>          # 절대경로 (~ 불가)
+DEPLOY_DIR = <레포 클론 절대경로>          # 러너 폴더 아님, ~ 불가
 ```
 
 ---
 
-## 3. 첫 배포 (GitHub)
-
-> GitHub 레포 → Actions → Deploy → Run workflow
-
----
-
-## 4. 자동 배포 (로컬)
+## 3. 배포 트리거 (로컬)
 
 ```yaml
-# .github/workflows/deploy.yml 의 push 주석 해제 → main 머지
+# .github/workflows/deploy.yml — PR 머지 전에 설정, 머지부터 자동 배포
 on:
-  workflow_dispatch: {}
+  workflow_dispatch: {}      # 수동 실행
   push:
-    branches: [main]
+    branches: [main]         # main 머지 시 자동 배포
 ```
