@@ -8,7 +8,7 @@
 > GitHub 레포 → Settings → Actions → Runners → New self-hosted runner → Linux / x64
 
 ```bash
-mkdir ~/actions-runner-<repo> && cd ~/actions-runner-<repo>   # 레포별 폴더
+mkdir -p ~/actions-runners/<repo> && cd ~/actions-runners/<repo>   # 러너 모음 폴더 아래 레포별 폴더
 
 # 화면의 Download 명령 실행 (curl, tar)
 
