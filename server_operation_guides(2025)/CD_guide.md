@@ -25,7 +25,7 @@ sudo ./svc.sh start
 > GitHub 레포 → Settings → Secrets and variables → Actions → Variables
 
 ```text
-DEPLOY_DIR = <레포 클론 절대경로>          # 러너 폴더 아님, ~ 불가
+DEPLOY_DIR = /home/<user-name>/<repo-path>          # 레포 클론 절대경로 (러너 폴더 아님, ~ 불가)
 ```
 
 ---
