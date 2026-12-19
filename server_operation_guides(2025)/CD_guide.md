@@ -12,8 +12,7 @@ mkdir -p ~/actions-runners/<repo> && cd ~/actions-runners/<repo>   # 러너 모�
 
 # 화면의 Download 명령 실행 (curl, tar)
 
-./config.sh --url <repo-URL> --token <token> \
-  --name <runner-name> --labels deploy --unattended          # 라벨 deploy 필수
+./config.sh --url <repo-URL> --token <token> --labels deploy --unattended   # 화면의 config 명령 뒤에 --labels deploy --unattended 추가
 
 sudo ./svc.sh install                                        # 수동 배포하던 계정으로 서비스 등록 (run.sh 대신)
 sudo ./svc.sh start
